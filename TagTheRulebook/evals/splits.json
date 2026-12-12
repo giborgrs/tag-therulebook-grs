@@ -1,0 +1,77 @@
+{
+ "description": "Part-held-out splits for scripts/loop.py, mirroring the exam (its Customs sections come from parts not in the practice split). Every section of a listed part belongs to that split; parts listed nowhere are 'train' (reranker training data and the example pool). tune: iterate freely. validation: the per-change gate. test: frozen; run only to accept a change and update the baseline. Parts were assigned by sha1(doc_id) order.",
+ "cases": {
+  "tune": {
+   "customs": 48,
+   "ip": 16
+  },
+  "validation": {
+   "customs": 24,
+   "ip": 8
+  },
+  "test": {
+   "customs": 48,
+   "ip": 16
+  }
+ },
+ "parts": {
+  "tune": {
+   "customs": [
+    "19CFR12",
+    "19CFR123",
+    "19CFR145",
+    "19CFR159",
+    "19CFR177",
+    "19CFR18"
+   ],
+   "ip": [
+    "37CFR201",
+    "37CFR225",
+    "37CFR5",
+    "37CFR6"
+   ]
+  },
+  "validation": {
+   "customs": [
+    "19CFR0",
+    "19CFR115",
+    "19CFR146",
+    "19CFR151",
+    "19CFR158",
+    "19CFR162",
+    "19CFR19"
+   ],
+   "ip": [
+    "37CFR205",
+    "37CFR212",
+    "37CFR226",
+    "37CFR235"
+   ]
+  },
+  "test": {
+   "customs": [
+    "19CFR10",
+    "19CFR101",
+    "19CFR111",
+    "19CFR113",
+    "19CFR118",
+    "19CFR132",
+    "19CFR134",
+    "19CFR142",
+    "19CFR163",
+    "19CFR176",
+    "19CFR178",
+    "19CFR24"
+   ],
+   "ip": [
+    "37CFR150",
+    "37CFR2",
+    "37CFR224",
+    "37CFR230",
+    "37CFR231",
+    "37CFR3",
+    "37CFR43"
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "default": {
+      "stackArn": "arn:aws:cloudformation:us-east-1:<AWS_ACCOUNT_ID>:stack/AgentCore-TagTheRulebook-default/400e90a0-f4cf-11f1-9ecc-12ffe0f0c0b9",
+      "resources": {
+        "credentials": {}
+      }
+    }
+  }
+}

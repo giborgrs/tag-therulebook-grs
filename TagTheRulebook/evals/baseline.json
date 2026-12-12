@@ -1,0 +1,50 @@
+{
+ "validation": {
+  "cases": 32,
+  "mean_f1": 0.588,
+  "mean_soft": 0.6036,
+  "passes": 10,
+  "abstains": 0,
+  "model_calls": 32,
+  "avg_in_tokens": 4811,
+  "avg_out_tokens": 274,
+  "cached_input_share": 0.288,
+  "usd_per_case": 0.00997,
+  "escalated": 0,
+  "latency_p50": 1.88,
+  "latency_max": 2.99,
+  "breakdown": {
+   "gold_terms": 109,
+   "not_shortlisted": 19,
+   "shown_missed": 45,
+   "predicted": 66,
+   "extra_related": 1,
+   "extra_unrelated": 20
+  }
+ },
+ "test": {
+  "cases": 64,
+  "mean_f1": 0.5987,
+  "mean_soft": 0.6088,
+  "passes": 19,
+  "abstains": 0,
+  "model_calls": 64,
+  "avg_in_tokens": 5266,
+  "avg_out_tokens": 302,
+  "cached_input_share": 0.3,
+  "usd_per_case": 0.0107,
+  "escalated": 0,
+  "latency_p50": 1.94,
+  "latency_max": 4.84,
+  "breakdown": {
+   "gold_terms": 294,
+   "not_shortlisted": 69,
+   "shown_missed": 98,
+   "predicted": 159,
+   "extra_related": 2,
+   "extra_unrelated": 30
+  }
+ },
+ "commit": "bd02dae+dirty",
+ "model": "global.anthropic.claude-sonnet-5-5"
+}

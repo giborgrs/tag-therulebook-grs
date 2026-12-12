@@ -1,0 +1,24 @@
+description: "Tag the Rulebook baseline eval: schema, verbatim evidence, valid pack ids, gold overlap"
+
+prompts:
+  - "{{request}}"
+
+providers:
+  - id: file://promptfoo_provider.py
+
+tests: file://tests.json
+
+defaultTest:
+  assert:
+    - type: python
+      value: file://checks.py:valid_json_schema
+      metric: schema
+    - type: python
+      value: file://checks.py:verbatim_evidence
+      metric: evidence
+    - type: python
+      value: file://checks.py:valid_pack_ids
+      metric: pack_ids
+    - type: python
+      value: file://checks.py:gold_overlap
+      metric: gold_overlap

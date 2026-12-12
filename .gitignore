@@ -1,0 +1,9 @@
+.env
+.env*.local
+.venv/
+node_modules/
+__pycache__/
+practice/
+/practice
+/.mcp.json
+*Test[1-5]/
